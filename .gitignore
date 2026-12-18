@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.exe
+*.pdb
+record.json
+docs/
+Сводка_по_проекту_2048.pdf
